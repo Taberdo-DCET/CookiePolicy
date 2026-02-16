@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Policy Modal</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="testing-panel">
+        <span class="testing-label">FOR TESTING ONLY</span>
+        <button id="resetCookieBtn" class="btn-reset">Reset Cookie</button>
+    </div>
+
+    <div class="cookie-modal-overlay" id="cookieBanner">
+        <div class="cookie-content-wrapper">
+            <div class="cookie-text-section">
+                <h2 class="cookie-heading">This Website uses cookies</h2>
+                <p class="cookie-description">
+                    We use cookies to provide the best experience on our website. This includes cookies for website functionality, to manage our commercial objectives and optimization. You can decide which cookie categories you would like to permit.
+                </p>
+                <p class="cookie-description">
+                    Please note that depending on your settings, the full functionality of our website may no longer be available. For more detailed information about our cookies, and to change your preferences at a later stage, see our privacy policy.
+                </p>
+                <div class="cookie-links">
+                    <a href="#" class="cookie-link">Privacy Policy</a>
+                    <a href="#" class="cookie-link">Imprint</a>
+                </div>
+            </div>
+            
+            <div class="cookie-actions">
+                <button class="btn btn-accept" id="acceptBtn">Accept All Cookies</button>
+                <button class="btn btn-decline" id="declineBtn">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
